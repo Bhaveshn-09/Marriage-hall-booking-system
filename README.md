@@ -73,3 +73,15 @@ Use a future date when testing. Example:
 ## Notes
 - This is a REST API backend; it does not include a web-page frontend. This H2 version uses temporary in-memory storage; data resets when the app stops.
 - For a classroom/demo project, the duplicate check is implemented in the service layer. For production use, add a database-level concurrency-safe reservation constraint/locking strategy.
+
+  HOME PAGE
+<img width="1903" height="879" alt="Screenshot 2026-12-12 092255" src="https://github.com/user-attachments/assets/507d6cd7-6369-4905-a230-24f4cd4d2af5" />
+
+ BOOKING FINDING
+<img width="1902" height="730" alt="Screenshot 2026-12-12 092320" src="https://github.com/user-attachments/assets/d95a4ac2-d6e6-45dc-8c72-f3fb13ca0f84" />
+
+BOOK A MARRIAGE HALL
+<img width="1214" height="509" alt="Screenshot 2026-12-12 092350" src="https://github.com/user-attachments/assets/0c182f37-1b42-4e05-879b-a54f9df5af8a" />
+
+https://marriagehallbookingmanagement-production-21269b1b.up.railway.app/
+
